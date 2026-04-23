@@ -69,7 +69,7 @@ export function AuthForm({ mode }: { mode: "login" | "signup" }) {
         return;
       }
 
-      router.replace(redirectedFrom);
+      router.replace(redirectedFrom as any);
       router.refresh();
     } finally {
       setSubmitting(false);
